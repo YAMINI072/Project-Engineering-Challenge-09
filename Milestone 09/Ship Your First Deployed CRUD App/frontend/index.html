@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study Sprint | Remember what you learned</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="."><span class="brand-mark">✦</span> Study Sprint</a><span class="tagline">small logs, stronger recall</span></header>
+  <main class="shell">
+    <section class="hero"><div><p class="eyebrow">YOUR LEARNING MEMORY</p><h1>Keep the thread<br><em>from session to session.</em></h1><p class="lede">A calm place to record what you studied, how long you stayed with it, and where your confidence landed.</p></div><div class="hero-stat"><span id="totalMinutes">0</span><small>minutes logged</small></div></section>
+    <section class="workspace">
+      <div class="panel form-panel"><div class="panel-heading"><div><p class="eyebrow">NEW ENTRY</p><h2 id="formTitle">Log a study session</h2></div><span class="step">01</span></div>
+        <form id="sessionForm"><label>What did you study?<input id="topic" name="topic" required minlength="2" placeholder="e.g. SQL joins" /></label><div class="two-col"><label>Minutes<input id="minutes" name="minutes" type="number" min="1" max="1440" required placeholder="45" /></label><label>Confidence<select id="confidence" name="confidence"><option value="1">1 — foggy</option><option value="2">2 — warming up</option><option value="3" selected>3 — getting there</option><option value="4">4 — solid</option><option value="5">5 — can teach it</option></select></label></div><label>Notes <span class="optional">optional</span><textarea id="notes" name="notes" rows="3" placeholder="The one thing you want to remember…"></textarea></label><div class="form-actions"><button class="primary" type="submit" id="submitButton">Save session <span>→</span></button><button class="text-button hidden" type="button" id="cancelButton">Cancel edit</button></div></form>
+      </div>
+      <div class="panel history-panel"><div class="panel-heading"><div><p class="eyebrow">YOUR HISTORY</p><h2>Recent sessions</h2></div><span class="count" id="sessionCount">0 entries</span></div><div id="status" class="status" role="status">Loading your history…</div><div id="sessionList" class="session-list"></div></div>
+    </section>
+  </main>
+  <footer>Built for the moment when “I know this” turns into “wait, how did that work again?”</footer>
+  <script src="config.js"></script><script src="app.js"></script>
+</body>
+</html>

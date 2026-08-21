@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: study-sprint-api
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DB_FILE
+        value: /var/data/study-sprint.db
+    disk:
+      name: study-sprint-data
+      mountPath: /var/data
+      sizeGB: 1
