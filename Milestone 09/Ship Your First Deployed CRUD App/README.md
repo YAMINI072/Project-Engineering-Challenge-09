@@ -41,6 +41,8 @@ Open `frontend/index.html` through a static server. For a deployed backend, upda
 ## Assignment Demo
 The demo covers Create, Read, Update, Delete, one route explanation, and the personal problem statement. The final video link is included in the pull request.
 
+[View the Study Sprint CRUD demo video](https://drive.google.com/file/d/1bB4kYxYSeZ3yw6LGmv1SKRssYkM8Dvw6/view?usp=sharing)
+
 ## API Validation
 The API rejects blank or too-short topics, non-integer or out-of-range minutes, invalid confidence scores, malformed IDs, and updates/deletes for missing records. The frontend exposes loading and error states rather than failing silently.
 
